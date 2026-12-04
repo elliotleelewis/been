@@ -80,6 +80,7 @@ describe("tap toast region", () => {
 
 	it("should close without undoing when dismissed", () => {
 		expect.hasAssertions();
+
 		freezeToday();
 
 		const rendered = renderRegion();

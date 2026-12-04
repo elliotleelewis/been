@@ -85,6 +85,7 @@ describe("regionalizer", () => {
 
 		// Swedish sorts Ö after Z, where English sorts it alongside O.
 		const result = regionalizer(countries, new Intl.Collator(["sv"]));
+
 		expect(result[0]?.values[0]?.values.map(({ name }) => name)).toStrictEqual(["Z", "Ö"]);
 	}, 5000);
 
@@ -94,6 +95,7 @@ describe("regionalizer", () => {
 		const countries: readonly Country[] = [germany, france];
 
 		regionalizer(countries, collator);
+
 		expect(countries).toStrictEqual([germany, france]);
 	}, 5000);
 });

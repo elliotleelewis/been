@@ -14,6 +14,7 @@ describe("app", () => {
 
 	it("should render", async () => {
 		expect.hasAssertions();
+
 		const store = createStore();
 		await loadMaplibreStyles(store);
 

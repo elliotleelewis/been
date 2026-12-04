@@ -46,6 +46,7 @@ describe("menu no results", () => {
 
 	it("should let a near miss be ticked where it stands", () => {
 		expect.hasAssertions();
+
 		freezeToday();
 
 		const { result, store } = renderNoResults([france]);

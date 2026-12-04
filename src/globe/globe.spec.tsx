@@ -34,6 +34,7 @@ describe("globe", () => {
 
 	it("should render", async () => {
 		expect.hasAssertions();
+
 		await loadMaplibreStyles();
 
 		const result = render(<Globe />);
@@ -43,6 +44,7 @@ describe("globe", () => {
 
 	it("should accept a ref", async () => {
 		expect.hasAssertions();
+
 		await loadMaplibreStyles();
 
 		const map = createRef<MapForwardedRef>();

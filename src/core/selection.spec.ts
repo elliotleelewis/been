@@ -34,6 +34,7 @@ describe("atoms", () => {
 	beforeEach(() => {
 		globalThis.localStorage.clear();
 	});
+
 	afterEach(() => {
 		vi.useRealTimers();
 		globalThis.localStorage.clear();
@@ -90,6 +91,7 @@ describe("atoms", () => {
 
 	it("should store a visit for each selected country", () => {
 		expect.hasAssertions();
+
 		freezeToday();
 
 		const store = createTestStore();

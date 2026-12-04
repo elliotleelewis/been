@@ -117,6 +117,7 @@ describe("globe pointer", () => {
 
 	it("should tick a country when it is clicked, and leave the camera where it is", async () => {
 		expect.hasAssertions();
+
 		freezeToday();
 
 		const store = createStore();
@@ -136,9 +137,11 @@ describe("globe pointer", () => {
 		const { container, map } = await renderGlobe(store);
 
 		pointAt(map, "mousemove", ENGLAND);
+
 		expect(container).toHaveTextContent("United Kingdom");
 
 		pointAt(map, "mousemove", OCEAN);
+
 		expect(container).not.toHaveTextContent("United Kingdom");
 	}, 30_000);
 

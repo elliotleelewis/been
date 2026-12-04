@@ -16,6 +16,7 @@ describe("taps", () => {
 
 	it("should tick a tapped country without moving the camera", () => {
 		expect.hasAssertions();
+
 		freezeToday();
 
 		const store = createStore();
