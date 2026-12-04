@@ -77,11 +77,13 @@ describe("globe focus", () => {
 		act(() => {
 			store.set(addCountryAtom, unitedKingdom.iso3166);
 		});
+
 		expect(fitBounds).toHaveBeenCalledWith(unitedKingdom.bounds);
 
 		act(() => {
 			store.set(removeCountryAtom, unitedKingdom.iso3166);
 		});
+
 		// The globe opens over the null island at its minimum zoom, so that is where an undo lands.
 		expect(easeTo).toHaveBeenCalledWith({
 			bearing: 0,

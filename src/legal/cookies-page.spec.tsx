@@ -46,6 +46,7 @@ describe("cookies page", () => {
 		expect(STORED_THINGS.map(({ key }) => key).toSorted()).toStrictEqual(
 			Object.values(STORAGE_KEYS).toSorted(),
 		);
+
 		for (const key of Object.values(STORAGE_KEYS)) {
 			expect(result.getByText(key)).toBeInTheDocument();
 		}

@@ -71,6 +71,7 @@ describe("share button", () => {
 		expect(dialog).toHaveTextContent("Anyone with the link sees your 2 countries");
 		expect(sharedVisitsIn(result)).toStrictEqual({ FR: {}, IT: {} });
 		expect(new globalThis.URL(linkIn(result)).pathname).toBe("/");
+
 		const qrCode = await result.findByRole("img", { name: "QR code for the link to your map" });
 
 		expect(qrCode).toBeInTheDocument();

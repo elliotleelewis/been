@@ -48,6 +48,7 @@ describe("search state", () => {
 
 	it("should tick the only match on submit, and clear the search", () => {
 		expect.hasAssertions();
+
 		freezeToday();
 
 		const store = createTestStore("fra");

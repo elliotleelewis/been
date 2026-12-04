@@ -43,6 +43,7 @@ describe("useGlobeLayers", () => {
 
 		expect(result.current.beenFilter).toStrictEqual(["in", ["get", "iso_3166_1"], ["literal", []]]);
 		expect(result.current.freshFilter).toStrictEqual(["==", ["get", "iso_3166_1"], "FR"]);
+
 		await waitFor(() => {
 			expect(result.current.freshPaint["fill-opacity"]).toBe(0.6);
 		});
