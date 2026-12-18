@@ -25,6 +25,7 @@ export const MenuResizer: FC<Props> = memo(({ controls }) => {
 			{...resizeProps}
 			// oxlint-disable-next-line jsx-a11y/prefer-tag-over-role -- An `hr` is a thematic break with nowhere to put the grip, and this separator is focusable.
 			role="separator"
+			// oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- A focusable separator with a value is a widget in WAI-ARIA, moved with the arrow keys, so it must take focus.
 			tabIndex={0}
 			className={RESIZER_CLASS_NAME}
 			aria-controls={controls}
