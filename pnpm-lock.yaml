@@ -268,8 +268,8 @@ importers:
         specifier: ^1.0.0
         version: 1.0.5
       '@vitejs/plugin-react':
-        specifier: ~6.3.0
-        version: 6.3.1(oxc-transform-react@0.164.0)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0))
+        specifier: ~6.4.0
+        version: 6.4.0(oxc-transform-react@0.164.0)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0))
       '@vitest/browser':
         specifier: ^5.0.0
         version: 5.1.2(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0))(vitest@5.1.2)
@@ -1420,6 +1420,9 @@ packages:
   '@rolldown/pluginutils@1.1.1':
     resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
+  '@rolldown/pluginutils@1.1.2':
+    resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
+
   '@sinclair/typebox@0.31.30':
     resolution: {integrity: sha512-MGsM7bVmHg3sUKCphlu3SGQ+T+5JTbygZWYArfKQCW5anJeACHeqLhcnf+R7XlCWZ+QR3C8JTBx3kCKJTN69ow==}
 
@@ -1946,13 +1949,13 @@ packages:
       maplibre-gl:
         optional: true
 
-  '@vitejs/plugin-react@6.3.1':
-    resolution: {integrity: sha512-kYc/mQZ8hnpFXNJXdrbm6kUbLya+V+Q5o3V2j06tR+4lVSyY9Pgx0eBw+eYTVseNUiMY2hr/3PM/EHVOYNKuHw==}
+  '@vitejs/plugin-react@6.4.0':
+    resolution: {integrity: sha512-U2On1kEbvl6L9okr8m5FMTwYmw/FWRStnoiDDJ0LrQFX7MlwliwaauD8xlBwCRGc+GcqqNdymcKd0fdDpAnbfw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@rolldown/plugin-babel': ^0.1.7 || ^0.2.0 || ^0.3.0
       babel-plugin-react-compiler: ^1.0.0
-      oxc-transform-react: '>=0.152.0 <0.157.0'
+      oxc-transform-react: '>=0.152.0 <0.165.0'
       vite: ^8.0.0
     peerDependenciesMeta:
       '@rolldown/plugin-babel':
@@ -3970,6 +3973,8 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.1': {}
 
+  '@rolldown/pluginutils@1.1.2': {}
+
   '@sinclair/typebox@0.31.30': {}
 
   '@swc/helpers@0.5.24': {}
@@ -4517,9 +4522,9 @@ snapshots:
     optionalDependencies:
       maplibre-gl: 6.21.0(@types/react@19.3.3)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
 
-  '@vitejs/plugin-react@6.3.1(oxc-transform-react@0.164.0)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0))':
+  '@vitejs/plugin-react@6.4.0(oxc-transform-react@0.164.0)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0))':
     dependencies:
-      '@rolldown/pluginutils': 1.1.1
+      '@rolldown/pluginutils': 1.1.2
       vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)
     optionalDependencies:
       oxc-transform-react: 0.164.0
