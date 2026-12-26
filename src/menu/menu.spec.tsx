@@ -1,4 +1,4 @@
-import { act, cleanup, fireEvent, render } from "@testing-library/react";
+import { act, fireEvent, render } from "@testing-library/react";
 import { Provider } from "jotai";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
@@ -49,9 +49,7 @@ describe("menu", () => {
 		globalThis.localStorage.clear();
 	});
 
-	// Auto-cleanup is not registered as the suite does not run with `globals`.
 	afterEach(() => {
-		cleanup();
 		// A tick outlives the test in local storage, where the next spec to load would read it.
 		globalThis.localStorage.clear();
 	});

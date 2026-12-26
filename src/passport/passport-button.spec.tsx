@@ -1,4 +1,4 @@
-import { act, cleanup, fireEvent, render, within } from "@testing-library/react";
+import { act, fireEvent, render, within } from "@testing-library/react";
 import { Provider, createStore } from "jotai";
 import { afterEach, describe, expect, it } from "vitest";
 
@@ -47,9 +47,7 @@ const turnForward = (dialog: HTMLElement, times: number): void => {
 };
 
 describe("passport button", () => {
-	// Auto-cleanup is not registered as the suite does not run with `globals`.
 	afterEach(() => {
-		cleanup();
 		globalThis.localStorage.clear();
 	});
 

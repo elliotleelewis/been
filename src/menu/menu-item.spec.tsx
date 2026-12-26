@@ -1,6 +1,6 @@
-import { act, cleanup, fireEvent, render } from "@testing-library/react";
+import { act, fireEvent, render } from "@testing-library/react";
 import { Provider, createStore } from "jotai";
-import { afterEach, describe, expect, it } from "vitest";
+import { describe, expect, it } from "vitest";
 
 import { pointedCountryAtom } from "../core/selection.ts";
 import { assertDefined } from "../core/test.ts";
@@ -29,11 +29,6 @@ const renderPointable = (): {
 };
 
 describe("menuItem", () => {
-	// Auto-cleanup is not registered as the suite does not run with `globals`.
-	afterEach(() => {
-		cleanup();
-	});
-
 	it("should render", () => {
 		expect.hasAssertions();
 

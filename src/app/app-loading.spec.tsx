@@ -1,15 +1,10 @@
-import { cleanup, render } from "@testing-library/react";
-import { afterEach, describe, expect, it } from "vitest";
+import { render } from "@testing-library/react";
+import { describe, expect, it } from "vitest";
 
 import { InRouter } from "../core/in-router.tsx";
 import { AppLoading } from "./app-loading.tsx";
 
 describe("app loading", () => {
-	// Auto-cleanup is not registered as the suite does not run with `globals`.
-	afterEach(() => {
-		cleanup();
-	});
-
 	it("should render the page's frame, with the search box disabled until the list loads and the small print linked", () => {
 		expect.hasAssertions();
 

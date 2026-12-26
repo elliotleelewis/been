@@ -4,9 +4,9 @@ import {
 	createRootRoute,
 	createRouter,
 } from "@tanstack/react-router";
-import { cleanup, render, waitFor } from "@testing-library/react";
+import { render, waitFor } from "@testing-library/react";
 import { Provider, createStore } from "jotai";
-import { afterEach, describe, expect, it } from "vitest";
+import { describe, expect, it } from "vitest";
 
 import { rawCountriesAtom } from "../core/dataset.ts";
 import { locationHashAtom, viewingSharedMapAtom } from "../core/location.ts";
@@ -45,10 +45,6 @@ const createMirrored = (path: string): Mirrored => {
 const LINK = `/#${shareHashOf(encodeShare({ FR: {} }, ["FR", "IT"]))}`;
 
 describe("mirrorLocation", () => {
-	afterEach(() => {
-		cleanup();
-	});
-
 	it("should open on the map the router starts at, before anything renders", () => {
 		expect.hasAssertions();
 

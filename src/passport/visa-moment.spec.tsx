@@ -1,4 +1,4 @@
-import { act, cleanup, render } from "@testing-library/react";
+import { act, render } from "@testing-library/react";
 import { Provider, createStore } from "jotai";
 import { createRef } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -24,9 +24,7 @@ const renderMoment = (reducedMotion: boolean): ReturnType<typeof createStore> =>
 };
 
 describe("visa moment", () => {
-	// Auto-cleanup is not registered as the suite does not run with `globals`.
 	afterEach(() => {
-		cleanup();
 		vi.restoreAllMocks();
 		globalThis.localStorage.clear();
 	});

@@ -1,5 +1,5 @@
-import { cleanup, render } from "@testing-library/react";
-import { afterEach, describe, expect, it } from "vitest";
+import { render } from "@testing-library/react";
+import { describe, expect, it } from "vitest";
 
 import { stampDesignOf } from "./stamp-design.ts";
 import { Stamp } from "./stamp.tsx";
@@ -14,11 +14,6 @@ const HOLY_SEE: PassportStamp = {
 };
 
 describe("stamp", () => {
-	// Auto-cleanup is not registered as the suite does not run with `globals`.
-	afterEach(() => {
-		cleanup();
-	});
-
 	it("should put an emblem of its code in the middle of a country with no outline", () => {
 		expect.hasAssertions();
 

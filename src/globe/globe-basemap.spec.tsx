@@ -17,8 +17,8 @@ const mapBehind = (spy: MockInstance): MapLibreMap | undefined => {
 
 /**
  * `Map` loads MapLibre asynchronously and the fill waits on the style that names its anchor, so
- * the layer landing is what says both have happened. The first map a run builds starts MapLibre's
- * workers cold, alongside every other test file, which on a CI runner has taken longer than 15s.
+ * the layer landing is what says both have happened. The wait is long because maps in other test
+ * files are drawing at the same time, in software, which slows this one down on a CI runner.
  */
 const renderGlobe = async (): Promise<MapLibreMap> => {
 	const addLayer = vi.spyOn(MapLibreMap.prototype, "addLayer");
