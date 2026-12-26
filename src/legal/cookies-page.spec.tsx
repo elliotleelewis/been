@@ -1,4 +1,4 @@
-import { act, cleanup, render } from "@testing-library/react";
+import { act, render } from "@testing-library/react";
 import { Provider, createStore } from "jotai";
 import { afterEach, describe, expect, it } from "vitest";
 
@@ -32,9 +32,7 @@ const tap = (button: HTMLElement): void => {
 };
 
 describe("cookies page", () => {
-	// Auto-cleanup is not registered as the suite does not run with `globals`.
 	afterEach(() => {
-		cleanup();
 		globalThis.localStorage.clear();
 	});
 

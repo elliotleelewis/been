@@ -1,5 +1,5 @@
-import { cleanup, render } from "@testing-library/react";
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { render } from "@testing-library/react";
+import { describe, expect, it, vi } from "vitest";
 
 import { stampDesignOf } from "./stamp-design.ts";
 import { StampPicture } from "./stamp-picture.tsx";
@@ -13,11 +13,6 @@ const FRANCE: PassportStamp = {
 };
 
 describe("stamp picture", () => {
-	// Auto-cleanup is not registered as the suite does not run with `globals`.
-	afterEach(() => {
-		cleanup();
-	});
-
 	it("should swap a stamp for a picture of itself once drawn, lettering and all", async () => {
 		expect.hasAssertions();
 

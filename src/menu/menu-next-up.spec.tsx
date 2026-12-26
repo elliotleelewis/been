@@ -1,4 +1,4 @@
-import { act, cleanup, render } from "@testing-library/react";
+import { act, render } from "@testing-library/react";
 import { Provider, createStore } from "jotai";
 import { afterEach, describe, expect, it } from "vitest";
 
@@ -28,9 +28,7 @@ const renderNextUp = (visited: boolean): ReturnType<typeof createStore> => {
 };
 
 describe("menu next up", () => {
-	// Auto-cleanup is not registered as the suite does not run with `globals`.
 	afterEach(() => {
-		cleanup();
 		globalThis.localStorage.clear();
 	});
 

@@ -1,4 +1,4 @@
-import { act, cleanup, render } from "@testing-library/react";
+import { act, render } from "@testing-library/react";
 import { Provider, createStore } from "jotai";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
@@ -27,10 +27,8 @@ const renderNoResults = (
 };
 
 describe("menu no results", () => {
-	// Auto-cleanup is not registered as the suite does not run with `globals`.
 	afterEach(() => {
 		vi.useRealTimers();
-		cleanup();
 		globalThis.localStorage.clear();
 	});
 

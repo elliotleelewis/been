@@ -1,4 +1,4 @@
-import { cleanup, fireEvent, render } from "@testing-library/react";
+import { fireEvent, render } from "@testing-library/react";
 import { Provider } from "jotai";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
@@ -21,11 +21,9 @@ describe("menuResizer", () => {
 		vi.spyOn(globalThis, "matchMedia").mockReturnValue(mockMediaQueryList());
 	});
 
-	// Auto-cleanup is not registered as the suite does not run with `globals`. The size the drag
-	// left behind goes too: it is in local storage, which outlives this file and is read by the
+	// The size the drag left behind is in local storage, which outlives this file and is read by the
 	// drawer's atom the moment another spec file imports it.
 	afterEach(() => {
-		cleanup();
 		globalThis.localStorage.clear();
 	});
 

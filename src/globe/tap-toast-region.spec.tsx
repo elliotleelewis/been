@@ -1,4 +1,4 @@
-import { act, cleanup, render } from "@testing-library/react";
+import { act, render } from "@testing-library/react";
 import { Provider, createStore } from "jotai";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
@@ -39,9 +39,7 @@ const tap = ({ store }: Rendered): void => {
 };
 
 describe("tap toast region", () => {
-	// Auto-cleanup is not registered as the suite does not run with `globals`.
 	afterEach(() => {
-		cleanup();
 		vi.useRealTimers();
 		globalThis.localStorage.clear();
 	});
