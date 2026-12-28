@@ -181,7 +181,7 @@ export interface PassportStamp {
 	readonly date: string | undefined;
 	/**
 	 * The country's outline as an SVG path in a 100-unit square, once the atlas has loaded: empty
-	 * where the atlas draws it as no more than a point, as it does the Holy See.
+	 * where the atlas draws it as no more than a point.
 	 */
 	readonly silhouette: string | undefined;
 }
