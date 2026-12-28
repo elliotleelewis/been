@@ -5,7 +5,7 @@ import { stampDesignOf } from "./stamp-design.ts";
 import { Stamp } from "./stamp.tsx";
 import type { PassportStamp } from "./types.ts";
 
-/** The Holy See's stamp, which the atlas draws no outline for, as only a point. */
+/** The Holy See's stamp, as it would be if the atlas drew no more than a point for it. */
 const HOLY_SEE: PassportStamp = {
 	country: { iso3166: "VA", name: "Vatican City", region: "150", subregion: "039" },
 	date: "09 NOV 2026",
